@@ -1,5 +1,10 @@
 # Welcome to the inventory-management-ui wiki!
 
+[![CI/CD Pipeline](https://github.com/metanull/inventory-management-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/metanull/inventory-management-ui/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/metanull/inventory-management-ui/actions/workflows/codeql.yml/badge.svg)](https://github.com/metanull/inventory-management-ui/actions/workflows/codeql.yml)
+[![Dependabot Updates](https://github.com/metanull/inventory-management-ui/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/metanull/inventory-management-ui/actions/workflows/dependabot/dependabot-updates)
+[![Generate Commit Documentation](https://github.com/metanull/inventory-management-ui/actions/workflows/generate-commit-docs.yml/badge.svg)](https://github.com/metanull/inventory-management-ui/actions/workflows/generate-commit-docs.yml)
+
 ## References:
 
 Read more on our github pages:
