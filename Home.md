@@ -1,4 +1,4 @@
-# Welcome to Inventory Management UI
+# Welcome to the inventory-management-ui wiki!
 
 ## References:
 
